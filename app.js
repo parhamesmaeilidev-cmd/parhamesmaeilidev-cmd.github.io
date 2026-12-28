@@ -2,7 +2,7 @@ const views = document.querySelectorAll('[data-view]');
 const screenImage = document.querySelector('#screen');
 views.forEach(btn => btn.onclick = () => {
  views.forEach(el => el.setAttribute('aria-pressed', el === btn));
- screenImage.src = `view${btn.dataset.view}.jpg`;
+ screenImage.src = `panel${btn.dataset.view}.png`;
  screenImage.alt = 'SalesPilot ' + btn.textContent;
 });
 function openLinkedProject() {
