@@ -6,7 +6,7 @@
     <title>Parham Esmaeili — Junior Python Developer</title>
     <meta
       name="description"
-      content="Parham Esmaeili, Computer Engineering student and junior Python developer. Explore a parking manager, a pricing calculator, a database schema, DeskKit and a two-player game."
+      content="Parham Esmaeili, Computer Engineering student and junior Python developer. Explore SalesPilot, DataFlow and other Python projects."
     />
     <link rel="icon" type="image/svg+xml" href="mark.svg" />
     <link rel="stylesheet" href="style.css" />
@@ -50,8 +50,7 @@
           <h1 id="intro">Parham<br />Esmaeili<span>.</span></h1>
           <h2>Junior Python Developer</h2>
           <p>
-            I build desktop apps and web tools for everyday tasks, from
-            assigning parking spaces to pricing a cleaning job.
+            I build Python tools for small businesses to track sales, check stock and compare supplier prices.
           </p>
           <div class="row">
             <a class="btn primary" href="mailto:parham.esmaeili.dev@gmail.com"
@@ -61,38 +60,28 @@
             ></a>
           </div>
         </div>
-        <figure aria-label="Interactive floor diagram of Smart Parking Manager">
-          <div class="fighead">
-            <a href="#parking">Smart Parking Manager</a><span>Floor plan</span>
-          </div>
-          <svg
-            id="diagram"
-            viewBox="0 0 500 388"
-            role="img"
-            aria-label="Four stacked parking decks. Select a floor for its capacity."
-          ></svg>
-          <noscript
-            >244 spaces across four floors. See the project below for a
-            screenshot.</noscript
-          >
-          <figcaption>
-            <div class="floors" role="group" aria-label="Show floor">
-              <button aria-pressed="true">All</button
-              ><button aria-pressed="false">F1</button
-              ><button aria-pressed="false">F2</button
-              ><button aria-pressed="false">F3</button
-              ><button aria-pressed="false">F4</button>
-            </div>
-            <output id="total" aria-live="polite">244 spaces</output>
-          </figcaption>
-        </figure>
+        <figure><div class="fighead"><a href="#salespilot">SalesPilot</a><span>Desktop preview</span></div>
+<a href="https://parhamesmaeilidev-cmd.github.io/salespilot/#demo"><img id="screen" src="view0.jpg" alt="SalesPilot overview"></a>
+<figcaption><div class="floors"><button data-view="0" aria-pressed="true">Overview</button><button data-view="1" aria-pressed="false">Analytics</button><button data-view="3" aria-pressed="false">Orders</button></div><a class="textlink" href="https://parhamesmaeilidev-cmd.github.io/salespilot/#demo">Live demo</a></figcaption></figure>
       </section>
       <section id="work" class="wrap work">
         <div class="title">
           <h2>Selected projects</h2>
           <span>Open a project to see the details</span>
         </div>
-        <details id="dataflow">
+        <details id="salespilot">
+          <summary>
+            <b class="ico"
+              ><svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="4" />
+                <path d="M6 16l5-6 3 3 4-6" /></svg></b
+            ><span>SalesPilot</span
+            ><small>Python, SQLite, JavaScript</small
+            ><svg><use href="#plus" /></svg>
+          </summary>
+          <div class="detail">
+            <div>
+              <h3>From daily sales to restocking</h3><p>SalesPilot connects orders, invoices and stock records in a local SQLite database. In the six-language browser demo, compare sales over 7 and 30 days, then check which two items need restocking. The demo uses fictional data and runs independently of the desktop app.</p><a class="textlink" href="https://parhamesmaeilidev-cmd.github.io/salespilot/#demo">Try the demo</a> · <a class="textlink" href="https://github.com/parhamesmaeilidev-cmd/salespilot">GitHub showcase</a></div><a href="view3.jpg"><img src="view3.jpg" alt="SalesPilot order history"></a></div></details><details id="dataflow">
           <summary>
             <b class="ico"
               ><svg viewBox="0 0 24 24">

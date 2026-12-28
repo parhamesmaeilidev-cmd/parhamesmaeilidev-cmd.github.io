@@ -644,3 +644,5 @@ footer p,
 }
 
 #deskkit .ico {background: #cfefef; color: #075960;}
+
+#screen{width:100%;display:block}figure{background:#ecf1fa;box-shadow:0 18px 45px #192f6114}figcaption .textlink{font-size:14px}figcaption{gap:10px;flex-wrap:wrap}.hero{grid-template-columns:42% 53%}@media(max-width:800px){.hero{grid-template-columns:1fr;gap:32px}figcaption{padding:12px}.floors button{font-size:12px;padding:8px}}
