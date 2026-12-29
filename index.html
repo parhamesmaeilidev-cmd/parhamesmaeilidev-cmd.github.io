@@ -5,10 +5,12 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Parham Esmaeili — Junior Python Developer</title>
-<meta content="Parham Esmaeili, Computer Engineering student and junior Python developer. Explore SalesPilot, DataFlow and other Python projects." name="description"/>
+<meta content="Parham Esmaeili, Computer Engineering student and junior Python developer. Explore DocuMind, SalesPilot, DataFlow and other Python projects." name="description"/>
 <link href="mark.svg" rel="icon" type="image/svg+xml"/>
 <link href="style.css?v=53" rel="stylesheet"/>
-<script defer="" src="app.js?v=53"></script>
+<style>
+.hero .invoice{background:#103b3e;color:white;border-radius:18px;overflow:hidden}.invoice .fighead,.invoice figcaption{padding:17px 6%;background:none;color:white;border:none}.invoice .fighead a,.invoice .fighead span,.invoice figcaption a{color:white}.invoice .fighead a:hover{color:#89f3d3}.receipt{margin:0 6%;padding:5%;background:#fff;color:#102039;border-radius:10px;font-size:clamp(15px,1.4vw,19px)}.receipt div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0}.receipt div:first-child{border-bottom:1px solid #ccd4e0;padding:0 0 14px;margin-bottom:8px}.receipt div:first-child b{font-size:1.3em}.receipt div:last-of-type{border-top:1px dashed #bccaca;margin-top:6px;padding:12px 0;font-weight:bold}.receipt output{display:block;background:#fff1dc;color:#843a06;border-radius:6px;padding:10px;font-size:.92em}.invoice button{background:#94f3d5;color:#0b3232;border:0;font-weight:bold;border-radius:7px;padding:10px 15px;font-size:15px}.invoice button:hover{background:#cdfbec}.invoice figcaption{flex-wrap:wrap;gap:8px}.invoice figcaption a{font-size:15px}.invoice .fighead span{opacity:1}.invoice .fighead a{font-weight:bold}#documind .ico{background:#d7f5ec;color:#075c4e}#documind .detail img{height:auto;object-fit:contain}#documind .detail a img{width:100%}@media(min-width:851px){.services-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:400px){.invoice button{font-size:14px;padding:9px}.invoice figcaption a{font-size:14px}}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#work">Skip to projects</a>
@@ -43,21 +45,23 @@
 <h1 id="intro">Parham<br/>Esmaeili<span>.</span></h1>
 <h2>Junior Python Developer</h2>
 <p>
-            I build Python tools for small businesses to track sales, check stock and compare supplier prices.
+            I build Python tools for small businesses to check invoices, track stock and compare supplier prices.
           </p>
 <div class="row">
 <a class="btn primary" href="mailto:parham.esmaeili.dev@gmail.com"><svg><use href="#mail"></use></svg>Get in touch</a><a class="textlink" href="https://github.com/parhamesmaeilidev-cmd">GitHub <svg><use href="#arrow"></use></svg></a>
 </div><p class="zone">Based in Iran (UTC+3:30) · Available 25–30 hours/week · I usually reply within 1 business day.</p>
 </div>
-<figure><div class="fighead"><a href="#salespilot">SalesPilot</a><span>Sample data</span></div>
-<a href="https://parhamesmaeilidev-cmd.github.io/salespilot/#demo"><img alt="SalesPilot daily revenue trend, sample data" id="screen" src="panel0.png"/></a>
-<figcaption><div class="floors"><button aria-pressed="true" data-view="0">Revenue</button><button aria-pressed="false" data-view="1">Analytics</button><button aria-pressed="false" data-view="3">Orders</button></div><a class="textlink" href="https://parhamesmaeilidev-cmd.github.io/salespilot/#demo">Live demo</a></figcaption></figure>
+<figure class="invoice"><div class="fighead"><a href="#documind">DocuMind</a><span>Sample invoice</span></div>
+<div class="receipt"><div><b>Northline</b><small>USD</small></div><div>Subtotal<span>$2,190.00</span></div><div>Tax<span>$438.00</span></div><div>Printed total<span>$2,638.00</span></div><output id="checkResult" aria-live="polite">The printed total is $10 too high.</output></div>
+<figcaption><button id="calc" aria-controls="checkResult" aria-expanded="false">Show calculation</button><a class="textlink" href="https://parhamesmaeilidev-cmd.github.io/documind/demo.html">Live demo ↗</a></figcaption></figure>
 </section>
 <section class="wrap work" id="work">
 <div class="title">
 <h2>Selected projects</h2>
 <span>Select a project to expand or collapse it.</span>
 </div>
+<details open id="documind"><summary><b class="ico"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 14l3 3 5-6"/></svg></b><span>DocuMind</span><small>Python, Pydantic, OCR</small><svg><use href="#plus"></use></svg><strong class="result">Extract invoice details from scans and PDFs, then check the numbers before exporting.</strong></summary>
+<div class="detail"><div><h3>Where did the extra $10 come from?</h3><p>Open Northline in the demo. DocuMind flags the mismatch so you can compare the numbers with the original invoice. OCR for English and Persian runs in your browser. Try it with sample documents only.</p><p>The separate Python validation sample includes 12 tests for invoice rules.</p><div class="project-links"><a class="textlink" href="https://parhamesmaeilidev-cmd.github.io/documind/demo.html">Live demo</a><a class="textlink" href="https://parhamesmaeilidev-cmd.github.io/documind/">Product tour</a><a class="textlink" href="https://github.com/parhamesmaeilidev-cmd/documind-python-sample">Python sample</a><a class="textlink" href="https://github.com/parhamesmaeilidev-cmd/documind-python-sample/actions">Test results</a></div></div><a href="https://parhamesmaeilidev-cmd.github.io/documind/review.webp"><img src="documind/review.webp" alt="DocuMind invoice review: source document beside extracted fields"/></a></div></details>
 <details id="salespilot" open="">
 <summary>
 <b class="ico"><svg viewbox="0 0 24 24">
@@ -94,7 +98,7 @@
 </div>
 </details>
 <a class="more textlink" href="https://github.com/parhamesmaeilidev-cmd?tab=repositories">All repositories ↗</a></section>
-<section class="wrap services" id="services"><h2>What I can build for you</h2><div class="services-grid"><article><h3>Sales and inventory tools</h3><p>Small Python applications that connect orders, invoices and stock records, so you can see what sold and what needs restocking.</p></article><article><h3>Excel and CSV automation</h3><p>Scripts that compare supplier lists, flag duplicates and invalid rows, and catch price changes that are easy to miss by hand.</p></article><article><h3>Quote and pricing tools</h3><p>Simple web tools that turn a service list into a clear, printable estimate for your customers.</p></article></div><h2>How I work</h2><ol><li><b>Understand the problem</b>Describe your current process or share a sample file showing where work slows down.</li><li><b>See a small demo first</b>We agree on the scope. I build the smallest useful version so you can check the direction before we expand it.</li><li><b>Deliver and explain</b>You receive the working tool, setup instructions and a short walkthrough.</li></ol></section><section class="wrap about" id="about">
+<section class="wrap services" id="services"><h2>What I can build for you</h2><div class="services-grid"><article><h3>Invoice review and OCR</h3><p>Turn scanned invoices into spreadsheet rows and flag totals that need a second look before export.</p></article><article><h3>Sales and inventory tools</h3><p>Small Python applications that connect orders, invoices and stock records, so you can see what sold and what needs restocking.</p></article><article><h3>Excel and CSV automation</h3><p>Scripts that compare supplier lists, flag duplicates and invalid rows, and catch price changes that are easy to miss by hand.</p></article><article><h3>Quote and pricing tools</h3><p>Simple web tools that turn a service list into a clear, printable estimate for your customers.</p></article></div><h2>How I work</h2><ol><li><b>Understand the problem</b>Describe your current process or share a sample file showing where work slows down.</li><li><b>See a small demo first</b>We agree on the scope. I build the smallest useful version so you can check the direction before we expand it.</li><li><b>Deliver and explain</b>You receive the working tool, setup instructions and a short walkthrough.</li></ol></section><section class="wrap about" id="about">
 <div class="biohead"><img alt="Parham Esmaeili" height="96" loading="lazy" src="profile53.jpg" width="96"/><h2>About me</h2></div>
 <div>
 <p>
@@ -118,5 +122,34 @@
 </div>
 </div>
 </footer>
-</body>
+<script>
+const calc=document.getElementById('calc');
+calc.onclick=()=>{const show=calc.getAttribute('aria-expanded')==='false';calc.setAttribute('aria-expanded',String(show));calc.textContent=show?'Show finding':'Show calculation';document.getElementById('checkResult').textContent=show?'$2,190 + $438 = $2,628, not $2,638.':'The printed total is $10 too high.';};
+function openLinkedProject() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.tagName === "DETAILS") target.open = true;
+}
+window.addEventListener("hashchange", openLinkedProject);
+openLinkedProject();
+document
+  .querySelector(".fighead a")
+  .addEventListener(
+    "click",
+    () => (document.querySelector("#documind").open = true),
+  );
+const copy = document.querySelector("#copy");
+copy.addEventListener("click", async () => {
+  const addr = document.querySelector(".email");
+  try {
+    await navigator.clipboard.writeText(addr.textContent);
+    copy.textContent = "Copied!";
+  } catch {
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.selectAllChildren(addr);
+    copy.textContent = "Email selected";
+  }
+  setTimeout(() => (copy.textContent = "Copy email"), 2400);
+});
+</script></body>
 </html>
